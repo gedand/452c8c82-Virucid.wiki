@@ -24,7 +24,7 @@ Fontos megemlíteni, hogy jelen diagramon két helyen van adatbázis elérés, e
 * date: fájl feltöltésének dátuma
 
 ## Threatek meghatározása (STRIDE)
-A threatek, veszélyek meghatározásához használtuk a STRIDE modelt.
+A threatek, veszélyek meghatározásához a STRIDE modellt használjuk. A STRIDE adott pontoknál felsorolunk néhány abuse case-t, azaz példákat arra, hogy a rendszerünket hogy nem lenne szabad majd használni.
 
 ### Spoofing (megszemélyesítés)
 A spoofing forrása lehet bármilyen külső szereplő akivel interakcióba lépünk. Elképzelhető például két eset:
@@ -49,3 +49,12 @@ DoS jellegű támadás lehet például, ha egy támadó túl sok képet próbál
 
 ### Elevation of Privilege (Jogosultsági szint emelése)
 Jogosultsági szint emelésnek minősül, ha egy felhasználóként bejelentkezett (vagy akár nem is bejelentkezett) támadó képes admin jogokat szerezni. Ezen pontnál érdemes megemlíteni ismét, hogy az admin egy dolgoban tér el a felhasználótól, hogy ő képes adatot módosítani (képet és a hozzá tartozó kommenteket törölni)
+
+## Biztonsági követelmények és mechanizmusok
+A biztonsági követelmények és használt mechanizmusok által szeretnénk biztosítani, hogy az előző pontban említett abuse case-ek ne fordulhassanak elő, a rendszert biztonságosan lehessen használni. A követelmények felsorolásához használjuk a CIA és AAA modelleket.
+
+### Confidentiality
+Confidentiality szempontból fontos, hogy a jelszó védelme megfelelően biztosított legyen. Ezért azt megfelelően kell tárolni, majd védeni brute force elleni védelemtől is. Emiatt az alkalmazásunkban a jelszavakra vonatkozó követelmények a következők:
+* Legalább 10 karakter hosszú,
+* tartalmazzon kisbetűt, nagybetűt és számot, és
+* az adatbázisban is tárolt jelszó hashe PBKDF2-SHA256 algoritmussal 16 byte-os salt értékkel és 200,000 iterációval legyen számolva.
