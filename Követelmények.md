@@ -6,4 +6,4 @@ Két aktor van, a felhasználó és az admin, a felhasználó tud regisztrálni,
 
 # Threat, Risk, Vulnerability Analysis
 
-<img src="https://github.com/gedand/452c8c82-Virucid/blob/main/images/adatfolyam-diagram" alt="Adatfolyam diagram" width="50%" height="50%">
+<img src="https://github.com/gedand/452c8c82-Virucid/blob/main/images/adatfolyam-diagram.png" alt="Adatfolyam diagram" width="50%" height="50%">
