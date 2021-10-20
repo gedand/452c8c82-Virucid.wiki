@@ -1,3 +1,3 @@
 # Use case-ek felsorolása
 
-[[images/use-case.jpg]]
+![Use case diagram](images/use_case.jpg)
