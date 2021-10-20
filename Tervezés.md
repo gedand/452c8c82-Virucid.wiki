@@ -4,13 +4,14 @@ A rendszer több komponensből áll, amelyeket az alábbi ábra szemléltet:
 
 <img src="https://github.com/gedand/452c8c82-Virucid/blob/main/images/komponensdiagram.png" alt="Komponens diagram" width="50%" height="50%">
 
-A rendszer összesen nyolc interfészt nyújt a felhasználók számára:
+A rendszer összesen hét interfészt nyújt a felhasználók számára:
 * Regisztráció: Ezen az interfészen tudják az új felhasználók az új fiókjukat létrehozni.
 * Bejelentkezés: A felhasználó ezen az interfészen keresztül tudnak bejelentkezni a rendszerbe.
 * Adat módosítása: Az adminisztrátorok ezen az interfészen keresztül tudják módosítani a módosítható adatokat.
-* Adat törlés: Az adminisztrátorok ezen az interfészen keresztül tudják törölni a törölhető adatokat.
+* Kép törlés: Az adminisztrátorok ezen az interfészen keresztül tudják törölni a törölhető adatokat.
 * Megjegyzés hozzáfűzés: A felhasználók ezen az interfészen tudnak megjegyzéseket hozzáfűzni a fájlokhoz.
 * Keresés: A felhasználók ezen az interfészek tudnak keresni a fájlok között.
 * Fájl feltöltés: A felhasználók ezen az interfészen tudnak fájlokat feltölteni a rendszerbe.
 * Fájl letöltés: A felhasználók ezen az interfészen tudnak fájlokat letölteni a rendszerből a saját számítógépükre. 
-A felhasználói adatokat a felhasználói adatbázisban tároljuk. Az adatok lekérdezéséhez egy különálló logikai komponenst fogunk megvalósítani. A feltöltött CAFF fájlok tárolása és kezelése egy hasonló séma szerint lesz implementálva. A két logikai komponens között külön interfészt hozunk létre, mivel CAFF kezelőben végrehajtott módosításokhoz ellenőriznünk kell a felhasználó szerepkörét.
+
+A felhasználói adatokat az adatbázis felhasználói adatok táblájában tároljuk. Az adatok lekérdezéséhez egy különálló logikai komponenst fogunk megvalósítani. A feltöltött CAFF fájlok tárolása és kezelése egy hasonló séma szerint lesz implementálva. A két logikai komponens között külön interfészt hozunk létre, mivel CAFF kezelőben végrehajtott módosításokhoz ellenőriznünk kell a felhasználó szerepkörét.
