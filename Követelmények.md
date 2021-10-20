@@ -1,3 +1,22 @@
+- [Use case-ek felsorolása](#use-case-ek-felsorol-sa)
+- [Threat, Risk, Vulnerability Analysis](#threat--risk--vulnerability-analysis)
+  * [Adatfolyam diagram](#adatfolyam-diagram)
+  * [Threatek meghatározása (STRIDE)](#threatek-meghat-roz-sa--stride-)
+    + [Spoofing (megszemélyesítés)](#spoofing--megszem-lyes-t-s-)
+    + [Tampering (hamisítás)](#tampering--hamis-t-s-)
+    + [Repudiation (tevékenységek letagadása)](#repudiation--tev-kenys-gek-letagad-sa-)
+    + [Information disclosure (információ szivárgás)](#information-disclosure--inform-ci--sziv-rg-s-)
+    + [Denial-of-Service (Szolgáltatás-megtagadás)](#denial-of-service--szolg-ltat-s-megtagad-s-)
+    + [Elevation of Privilege (Jogosultsági szint emelése)](#elevation-of-privilege--jogosults-gi-szint-emel-se-)
+  * [Biztonsági követelmények és mechanizmusok](#biztons-gi-k-vetelm-nyek--s-mechanizmusok)
+    + [Confidentiality](#confidentiality)
+    + [Integrity](#integrity)
+    + [Availability](#availability)
+    + [Authentication](#authentication)
+    + [Authorization](#authorization)
+    + [Auditing](#auditing)
+    + [Input validáció, szanitizáció](#input-valid-ci---szanitiz-ci-)
+
 # Use case-ek felsorolása
 
 Két aktor van, a felhasználó és az admin, a felhasználó tud regisztrálni, bejelentkezni, képet feltölteni, kommentet hozzáfűzni, képet letölteni és keresni. Az admin képes képet törölni és rendelkezik a felhasználó összes jogosultságával, kivéve regisztrálás. 
