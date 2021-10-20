@@ -4,3 +4,6 @@ Két aktor van, a felhasználó és az admin, a felhasználó tud regisztrálni,
 
 <img src="https://github.com/gedand/452c8c82-Virucid/blob/main/images/use_case.jpg" alt="Use case diagram" width="50%" height="50%">
 
+# Threat, Risk, Vulnerability Analysis
+
+<img src="https://github.com/gedand/452c8c82-Virucid/blob/main/images/adatfolyam-diagram" alt="Adatfolyam diagram" width="50%" height="50%">
