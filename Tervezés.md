@@ -17,6 +17,7 @@ A rendszer összesen hét interfészt nyújt a felhasználók számára:
 A felhasználói adatokat a felhasználói adatbázisban tároljuk. Az adatok lekérdezéséhez egy különálló logikai komponenst fogunk megvalósítani. A feltöltött CAFF fájlok tárolása és kezelése egy hasonló séma szerint lesz implementálva. A két logikai komponens között külön interfészt hozunk létre, mivel CAFF kezelőben végrehajtott módosításokhoz ellenőriznünk kell a felhasználó szerepkörét.
 
 # UML Szekvenciadiagramok
+A szekvencia diagramok esetében, amikor input érkezik a webszerverhez, az egyszerűség kedvéért nem tüntettük fel, hogy ne legyen zavaró és túl komplikált, de a webszerver, **minden esetben lefuttat egy input szanitizációt és egy input validációt. Ez egy kritikus pont az alkalmazás működésében.**
 
 ## Bejelentkezés
 <img src="https://github.com/gedand/452c8c82-Virucid/blob/main/images/szekvencia2.jpg" alt="Szekvenciadiagram" width="40%" height="40%">
