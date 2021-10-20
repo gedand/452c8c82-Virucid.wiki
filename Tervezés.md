@@ -14,4 +14,11 @@ A rendszer összesen hét interfészt nyújt a felhasználók számára:
 * Fájl feltöltés: A felhasználók ezen az interfészen tudnak fájlokat feltölteni a rendszerbe.
 * Fájl letöltés: A felhasználók ezen az interfészen tudnak fájlokat letölteni a rendszerből a saját számítógépükre. 
 
-A felhasználói adatokat az adatbázis felhasználói adatok táblájában tároljuk. Az adatok lekérdezéséhez egy különálló logikai komponenst fogunk megvalósítani. A feltöltött CAFF fájlok tárolása és kezelése egy hasonló séma szerint lesz implementálva. A két logikai komponens között külön interfészt hozunk létre, mivel CAFF kezelőben végrehajtott módosításokhoz ellenőriznünk kell a felhasználó szerepkörét.
+A felhasználói adatokat a felhasználói adatbázisban tároljuk. Az adatok lekérdezéséhez egy különálló logikai komponenst fogunk megvalósítani. A feltöltött CAFF fájlok tárolása és kezelése egy hasonló séma szerint lesz implementálva. A két logikai komponens között külön interfészt hozunk létre, mivel CAFF kezelőben végrehajtott módosításokhoz ellenőriznünk kell a felhasználó szerepkörét.
+
+# UML Szekvenciadiagramok
+## Teszt
+<img src="https://github.com/gedand/452c8c82-Virucid/blob/main/images/szekvencia1.png" alt="Szekvenciadiagram" width="50%" height="50%">
+
+## Teszt
+<img src="https://github.com/gedand/452c8c82-Virucid/blob/main/images/szekvencia1.png" alt="Szekvenciadiagram" width="50%" height="50%">
