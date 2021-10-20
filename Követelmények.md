@@ -23,7 +23,7 @@ Fontos megemlíteni, hogy jelen diagramon két helyen van adatbázis elérés, e
 * location: fájl elérése a szerveren
 * date: fájl feltöltésének dátuma
 
-## Threatek meghatározása
+## Threatek meghatározása (STRIDE)
 A threatek, veszélyek meghatározásához használtuk a STRIDE modelt.
 
 ### Spoofing (megszemélyesítés)
@@ -43,3 +43,9 @@ Ilyen előfordulhat például, ha egy felhasználó képes letagadni, hogy komme
 
 ### Information disclosure (információ szivárgás)
 Információ szivárgás történhet például, ha egy támadó képes személyes adatokhoz hozzáférni, akár az adatbázisból, akár belső folyamatok közötti kommunikációból.
+
+### Denial-of-Service (Szolgáltatás-megtagadás)
+DoS jellegű támadás lehet például, ha egy támadó túl sok képet próbál egyszerre le- és feltölteni az áruházba, ezzel túlterhelve a rendszert
+
+### Elevation of Privilege (Jogosultsági szint emelése)
+Jogosultsági szint emelésnek minősül, ha egy felhasználóként bejelentkezett (vagy akár nem is bejelentkezett) támadó képes admin jogokat szerezni. Ezen pontnál érdemes megemlíteni ismét, hogy az admin egy dolgoban tér el a felhasználótól, hogy ő képes adatot módosítani (képet és a hozzá tartozó kommenteket törölni)
