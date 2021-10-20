@@ -1,18 +1,9 @@
 # Számítógép Biztonság Házi Feladat
 
-A csapat neve eredetileg nem ez volt, viszont mivel a Moodlebe ez került be, ezt használjuk. A csapattagok monogramjai: BD, GA, KB, MR, PB
+A csapat neve eredetileg nem 452c8c82-Virucid volt, viszont mivel a Moodlebe ez került be, ezt használjuk. A csapattagok monogramjai: BD, GA, KB, MR, PB
 
 A fejezetek elérését a pontozási útmutatónak megfelelően szúrtuk be.
 
-1. KÖVETELMÉNYEK
-    * Use-case-ek felsorolása
-    * Threat, Risk, Vulnerability Analysis
-    
-2. DESIGN
-    * UML komponens diagram
-    * UML szekvencia diagramok
-
-3. TESZTELÉSI TERVEK
-    * Funkcionális tesztelés
-    * Biztonsági tesztelés
-
+1. [KÖVETELMÉNYEK](https://github.com/gedand/452c8c82-Virucid/wiki/K%C3%B6vetelm%C3%A9nyek) 
+2. [TERVEZÉS](https://github.com/gedand/452c8c82-Virucid/wiki/Tervez%C3%A9s)
+3. [TESZTELÉS](https://github.com/gedand/452c8c82-Virucid/wiki/Tesztel%C3%A9s)
