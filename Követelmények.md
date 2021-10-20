@@ -22,3 +22,11 @@ Fontos megemlíteni, hogy jelen diagramon két helyen van adatbázis elérés, e
 * id: fájl azonosítója, ami alapján meg lehet találni
 * location: fájl elérése a szerveren
 * date: fájl feltöltésének dátuma
+
+## Threatek meghatározása
+A threatek, veszélyek meghatározásához használtuk a STRIDE modelt.
+
+### Spoofing (megszemélyesítés)
+A spoofing forrása lehet bármilyen külső szereplő akivel interakcióba lépünk. Elképzelhető például két eset:
+* Egy felhasználó más nevében próbál kommentelni, viszont ezt mindenki csak saját magának teheti meg.
+* Egy felhasználó megpróbál admin jogosultságokat használni, ilyen például: kép törlése, azzal együtt komment törlése.
