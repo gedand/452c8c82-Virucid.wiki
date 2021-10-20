@@ -4,6 +4,6 @@ A csapat neve eredetileg nem 452c8c82-Virucid volt, viszont mivel a Moodlebe ez 
 
 A fejezetek elérését a pontozási útmutatónak megfelelően szúrtuk be.
 
-1. [KÖVETELMÉNYEK](https://github.com/gedand/452c8c82-Virucid/wiki/K%C3%B6vetelm%C3%A9nyek) 
-2. [TERVEZÉS](https://github.com/gedand/452c8c82-Virucid/wiki/Tervez%C3%A9s)
-3. [TESZTELÉS](https://github.com/gedand/452c8c82-Virucid/wiki/Tesztel%C3%A9s)
+1. [Követelmények](https://github.com/gedand/452c8c82-Virucid/wiki/K%C3%B6vetelm%C3%A9nyek) 
+2. [Tervezés](https://github.com/gedand/452c8c82-Virucid/wiki/Tervez%C3%A9s)
+3. [Tesztelés](https://github.com/gedand/452c8c82-Virucid/wiki/Tesztel%C3%A9s)
