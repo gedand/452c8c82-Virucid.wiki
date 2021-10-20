@@ -18,7 +18,22 @@ A felhasználói adatokat a felhasználói adatbázisban tároljuk. Az adatok le
 
 # UML Szekvenciadiagramok
 ## Teszt
-<img src="https://github.com/gedand/452c8c82-Virucid/blob/main/images/szekvencia1.png" alt="Szekvenciadiagram" width="50%" height="50%">
+<img src="https://github.com/gedand/452c8c82-Virucid/blob/main/images/szekvencia1.jpg" alt="Szekvenciadiagram" width="40%" height="40%">
 
 ## Teszt
-<img src="https://github.com/gedand/452c8c82-Virucid/blob/main/images/szekvencia1.png" alt="Szekvenciadiagram" width="50%" height="50%">
+<img src="https://github.com/gedand/452c8c82-Virucid/blob/main/images/szekvencia2.jpg" alt="Szekvenciadiagram" width="40%" height="40%">
+
+## Teszt
+<img src="https://github.com/gedand/452c8c82-Virucid/blob/main/images/szekvencia3.jpg" alt="Szekvenciadiagram" width="40%" height="40%">
+
+## Teszt
+<img src="https://github.com/gedand/452c8c82-Virucid/blob/main/images/szekvencia4.png" alt="Szekvenciadiagram" width="40%" height="40%">
+
+## Teszt
+<img src="https://github.com/gedand/452c8c82-Virucid/blob/main/images/szekvencia5.png" alt="Szekvenciadiagram" width="40%" height="40%">
+
+## Teszt
+<img src="https://github.com/gedand/452c8c82-Virucid/blob/main/images/szekvencia6.png" alt="Szekvenciadiagram" width="40%" height="40%">
+
+## Teszt
+<img src="https://github.com/gedand/452c8c82-Virucid/blob/main/images/szekvencia7.png" alt="Szekvenciadiagram" width="40%" height="40%">
