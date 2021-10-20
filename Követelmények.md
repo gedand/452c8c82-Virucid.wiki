@@ -28,5 +28,18 @@ A threatek, veszélyek meghatározásához használtuk a STRIDE modelt.
 
 ### Spoofing (megszemélyesítés)
 A spoofing forrása lehet bármilyen külső szereplő akivel interakcióba lépünk. Elképzelhető például két eset:
-* Egy felhasználó más nevében próbál kommentelni, viszont ezt mindenki csak saját magának teheti meg.
-* Egy felhasználó megpróbál admin jogosultságokat használni, ilyen például: kép törlése, azzal együtt komment törlése.
+* Egy felhasználó más nevében próbál kommentelni
+* Egy felhasználó megpróbál admin jogosultságokat használni (kép törlése, azzal együtt komment törlése)
+
+### Tampering (hamisítás)
+Ilyen veszélyekre főleg belső folyamatok, adatfolyamok során kell figyelni. Támadó megpróbálhatja például
+* egy kép feltöltési dátumát megváltozatni
+* egy komment tartalmát megváltoztatni,
+* egy komment szerzőjét megváltoztatni, vagy
+* próbálhat kártékony fájlt feltölteni úgy, hogy ezt a szerver utána feldolgozza, vagy a felhasználók le tudják tölteni.
+
+### Repudiation (tevékenységek letagadása)
+Ilyen előfordulhat például, ha egy felhasználó képes letagadni, hogy kommentelt egy kép alá.
+
+### Information disclosure (információ szivárgás)
+Információ szivárgás történhet például, ha egy támadó képes személyes adatokhoz hozzáférni, akár az adatbázisból, akár belső folyamatok közötti kommunikációból.
