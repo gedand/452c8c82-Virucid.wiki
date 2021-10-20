@@ -13,7 +13,7 @@
 
 A rendszer több komponensből áll, amelyeket az alábbi ábra szemléltet:
 
-<img src="https://github.com/gedand/452c8c82-Virucid/blob/main/images/komponensdiagram.png" alt="Komponens diagram" width="50%" height="50%">
+<img src="https://github.com/gedand/452c8c82-Virucid/blob/main/images/komponensdiagram.png" alt="Komponens diagram" width="70%" height="70%">
 
 A rendszer összesen hét interfészt nyújt a felhasználók számára:
 * Regisztráció: Ezen az interfészen tudják az új felhasználók az új fiókjukat létrehozni.
