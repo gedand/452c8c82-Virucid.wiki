@@ -5,7 +5,7 @@ Két aktor van, a felhasználó és az admin, a felhasználó tud regisztrálni,
 <img src="https://github.com/gedand/452c8c82-Virucid/blob/main/images/use_case.jpg" alt="Use case diagram" width="50%" height="50%">
 
 # Threat, Risk, Vulnerability Analysis
-
+## Adatfolyam diagram
 Az alábbi adatfolyam diagramon megjelenítjük az asseteket a köztük fennálló viszonyokkal:
 
 <img src="https://github.com/gedand/452c8c82-Virucid/blob/main/images/adatfolyam-diagram.png" alt="Adatfolyam diagram" width="50%" height="50%">
@@ -14,8 +14,8 @@ Fontos megemlíteni, hogy jelen diagramon két helyen van adatbázis elérés, e
 
 **Felhasználói adatok tábla:**
 * username: felhasználónév
-* password: jelszó salted hashe
-* token: a user/admin autentikálása után használt token
+* password: jelszó salted hashe (A hash PBKDF2-SHA256 algoritmussal 16 byte-os salt értékkel és 200,000 iterációval lesz számolva)
+* token: a user/admin autentikálása után használt token (JWT token)
 * is_admin: true/false annak megfelelően, hogy a bejelentkezett illető admin-e
 
 **CAFF adatok tábla:**
