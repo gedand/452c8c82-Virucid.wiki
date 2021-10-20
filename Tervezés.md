@@ -17,23 +17,24 @@ A rendszer összesen hét interfészt nyújt a felhasználók számára:
 A felhasználói adatokat a felhasználói adatbázisban tároljuk. Az adatok lekérdezéséhez egy különálló logikai komponenst fogunk megvalósítani. A feltöltött CAFF fájlok tárolása és kezelése egy hasonló séma szerint lesz implementálva. A két logikai komponens között külön interfészt hozunk létre, mivel CAFF kezelőben végrehajtott módosításokhoz ellenőriznünk kell a felhasználó szerepkörét.
 
 # UML Szekvenciadiagramok
-## Teszt
-<img src="https://github.com/gedand/452c8c82-Virucid/blob/main/images/szekvencia1.jpg" alt="Szekvenciadiagram" width="40%" height="40%">
 
-## Teszt
+## Bejelentkezés
 <img src="https://github.com/gedand/452c8c82-Virucid/blob/main/images/szekvencia2.jpg" alt="Szekvenciadiagram" width="40%" height="40%">
 
-## Teszt
+## Regisztráció
 <img src="https://github.com/gedand/452c8c82-Virucid/blob/main/images/szekvencia3.jpg" alt="Szekvenciadiagram" width="40%" height="40%">
 
-## Teszt
+## CAFF fájlfeltöltés
+<img src="https://github.com/gedand/452c8c82-Virucid/blob/main/images/szekvencia1.jpg" alt="Szekvenciadiagram" width="40%" height="40%">
+
+## CAFF letöltés
 <img src="https://github.com/gedand/452c8c82-Virucid/blob/main/images/szekvencia4.png" alt="Szekvenciadiagram" width="40%" height="40%">
 
-## Teszt
-<img src="https://github.com/gedand/452c8c82-Virucid/blob/main/images/szekvencia5.png" alt="Szekvenciadiagram" width="40%" height="40%">
+## CAFF törlése
+<img src="https://github.com/gedand/452c8c82-Virucid/blob/main/images/szekvencia7.png" alt="Szekvenciadiagram" width="40%" height="40%">
 
-## Teszt
+## Keresés
 <img src="https://github.com/gedand/452c8c82-Virucid/blob/main/images/szekvencia6.png" alt="Szekvenciadiagram" width="40%" height="40%">
 
-## Teszt
-<img src="https://github.com/gedand/452c8c82-Virucid/blob/main/images/szekvencia7.png" alt="Szekvenciadiagram" width="40%" height="40%">
+## Kommentelés
+<img src="https://github.com/gedand/452c8c82-Virucid/blob/main/images/szekvencia5.png" alt="Szekvenciadiagram" width="40%" height="40%">
