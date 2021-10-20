@@ -1,3 +1,16 @@
+- [UML Komponensdiagram](#uml-komponensdiagram)
+- [UML Szekvenciadiagramok](#uml-szekvenciadiagramok)
+  * [Bejelentkezés](#bejelentkezés)
+  * [Regisztráció](#regisztráció)
+  * [CAFF fájlfeltöltés](#caff-fájlfeltöltés)
+  * [CAFF letöltés](#caff-letöltés)
+  * [CAFF törlése](#caff-törlése)
+  * [Keresés](#keresés)
+  * [Kommentelés](#kommentelés)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
+
 # UML Komponensdiagram
 
 A rendszer több komponensből áll, amelyeket az alábbi ábra szemléltet:
@@ -17,7 +30,6 @@ A rendszer összesen hét interfészt nyújt a felhasználók számára:
 A felhasználói adatokat a felhasználói adatbázisban tároljuk. Az adatok lekérdezéséhez egy különálló logikai komponenst fogunk megvalósítani. A feltöltött CAFF fájlok tárolása és kezelése egy hasonló séma szerint lesz implementálva. A két logikai komponens között külön interfészt hozunk létre, mivel CAFF kezelőben végrehajtott módosításokhoz ellenőriznünk kell a felhasználó szerepkörét.
 
 # UML Szekvenciadiagramok
-A szekvencia diagramok esetében, amikor input érkezik a webszerverhez, az egyszerűség kedvéért nem tüntettük fel, hogy ne legyen zavaró és túl komplikált, de a webszerver, **minden esetben lefuttat egy input szanitizációt és egy input validációt. Ez egy kritikus pont az alkalmazás működésében.**
 
 ## Bejelentkezés
 <img src="https://github.com/gedand/452c8c82-Virucid/blob/main/images/szekvencia2.jpg" alt="Szekvenciadiagram" width="40%" height="40%">
