@@ -1,6 +1,6 @@
 # Számítógép Biztonság Házi Feladat
 
-A csapat neve eredetileg nem 452c8c82-Virucid volt, viszont mivel a Moodlebe ez került be, ezt használjuk. A csapattagok monogramjai: BD, GA, KB, MR, PB
+A csapat neve eredetileg nem 452c8c82-Virucid volt, hanem Vírusirtók, viszont mivel a Moodlebe ez került be először, ezt használjuk. A csapattagok monogramjai: BD, GA, KB, MR, PB
 
 A fejezetek elérését a pontozási útmutatónak megfelelően szúrtuk be.
 
