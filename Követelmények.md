@@ -85,7 +85,7 @@ Confidentiality szempontból fontos, hogy a jelszó védelme megfelelően biztos
 Az integritásra vonatkozó támadásként említettük a módosítást, vagy törlést. A módosítást már a funkcionális követelményekből is kizártuk, kizárólag törölni lehet, és ahhoz csak az adminnak van joga. Így tehát biztonsági szempontból fontos, hogy ezeket a funkcionális követelményeket maximálisan betartsuk.
 
 ### Availability
-Az alkalmazásunk nem állít korlátokat elérhetőség szempontból, mindig elérhetőnek kell lennie. Két korlátot viszont megszabunk a CAFF fájlokra vonatkozóan. Az egyik, hogy egy user csak legalább 5 másodperccel az előző fájl elküldése után küldhet újat, illetve, hogy maximum 20 MB-os fájlok tölthetők fel. Ezzel a DoS bizonyos formái ellen is szándékozunk védekezni.
+Az alkalmazásunk nem állít korlátokat elérhetőség szempontból, mindig elérhetőnek kell lennie. Egy korlátot viszont megszabunk a CAFF fájlokra vonatkozóan, maximum 20 MB-os fájlok tölthetők fel. Ezzel a DoS bizonyos formái ellen is szándékozunk védekezni.
 
 ### Authentication
 Autentikációra vonatkozó követelmény, hogy a felhasználók kizárólag bejelentkezés után érjék el az alkalmazás funkcióit. Ha nem bejelentkezett felhasználók próbálnak elérni egyéb funkciókat, átirányításra kerülnek a login oldalra.
